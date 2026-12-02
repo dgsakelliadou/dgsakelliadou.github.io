@@ -24,8 +24,6 @@ My research focuses on multivariate methods for interareal communication as well
 
 - Multivariate models for Communication Subspaces/Latent Communication
 - Dynamical Systems
-- Optimal Control for Continuous Attractor Networks
-- Traveling waves
 
 
 
