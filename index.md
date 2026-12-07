@@ -32,8 +32,3 @@ My research focuses on multivariate methods for interareal communication as well
 📧 [dgsakelliadou@gmail.com](mailto:dgsakelliadou@gmail.com)  
 🐙 [GitHub](https://github.com/dgsakelliadou)  
 🦖 [Scholar](https://scholar.google.com/citations?user=wI1HM2IAAAAJ&hl=en)
-
-
----
-
-*Last updated: October 2025*
