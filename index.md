@@ -20,6 +20,12 @@ My research focuses on multivariate methods for interareal communication as well
 
 
 
+## Updates
+
+- **Dec 2026:** My paper "[Low-dimensional prefrontal representations of objects during working memory](https://www.biorxiv.org/content/10.64898/2026.06.03.729348v2)" was accepted into PLOS Computational Biology
+
+
+
 ## Research Interests
 
 - Multivariate models for Communication Subspaces/Latent Communication
