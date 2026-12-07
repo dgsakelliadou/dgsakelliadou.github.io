@@ -97,11 +97,12 @@ h1, h2, h3, h4, h5, h6 {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 0.3em 2.5em;
-  margin: 4px 0 12px 0;
-  font-size: 0.95em;
+  gap: 0.5em 3.5em;
+  margin: 6px 0 12px 0;
+  font-size: 0.85em;
   font-style: italic;
-  color: #888;
+  letter-spacing: 0.03em;
+  color: #a3a3a3;
 }
 
 /* Single page layout improvements */
