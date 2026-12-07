@@ -92,6 +92,18 @@ h1, h2, h3, h4, h5, h6 {
   font-weight: 500;
 }
 
+/* Research areas: small, faded, italic, widely spaced */
+.profile-container .interests {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.3em 2.5em;
+  margin: 4px 0 12px 0;
+  font-size: 0.95em;
+  font-style: italic;
+  color: #888;
+}
+
 /* Single page layout improvements */
 .home {
   max-width: 800px;

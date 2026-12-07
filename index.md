@@ -7,6 +7,7 @@ title: Danai Georgia Sakelliadou
   <img src="/assets/images/profile.png" alt="Danai Georgia Sakelliadou" class="profile-photo">
   <h1>Danai Georgia Sakelliadou</h1>
   <p class="subtitle">MD/Computational Neuroscientist</p>
+  <p class="interests"><span>systems neuroscience</span><span>dynamical systems and control</span><span>machine learning theory</span></p>
 </div>
 
 ---
@@ -23,13 +24,6 @@ My research focuses on multivariate methods for interareal communication as well
 ## Updates
 
 - **Dec 2026:** My paper "[Low-dimensional prefrontal representations of objects during working memory](https://www.biorxiv.org/content/10.64898/2026.06.03.729348v2)" was accepted into PLOS Computational Biology
-
-
-
-## Research Interests
-
-- Multivariate models for Communication Subspaces/Latent Communication
-- Dynamical Systems
 
 
 
